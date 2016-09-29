@@ -1,3 +1,5 @@
+# DC/OS SDK Developer Guide
+
 This guide is a work in progress.
 
 # Overview
